@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KaspCAD Studio - Privacy Policy</title>
+<style>
+body {
+  background: #10151e;
+  color: #e2e8f0;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  margin: 0;
+  padding: 25px;
+}
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 30px;
+  background: #1b2432;
+  border-radius: 16px;
+}
+h1, h2 { color: #60a5fa; }
+a { color: #93c5fd; }
+footer {
+  margin-top: 40px;
+  color: #a0aec0;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>KaspCAD Studio</h1>
+<h2>Privacy Policy</h2>
+<p>Last updated: December 8, 2026</p>
+
+<h2>1. Data Controller</h2>
+<p>KaspCAD Studio is operated by FULL LEGAL NAME, Italy.</p>
+<p>Contact:
+<a href="mailto:kasperv455@gmail.com">kasperv455@gmail.com</a>
+</p>
+
+<h2>2. Information We Process</h2>
+<p>When you create an account or use online features,
+we may process your email address, account identifier,
+authentication information, optional profile information,
+saved projects and technical connection data.</p>
+<p>Projects and application preferences may also be
+stored locally on your device. Account registration
+is optional for supported offline features.</p>
+
+<h2>3. Purpose and Legal Basis</h2>
+<p>We process information to provide authentication,
+project storage, application functionality and customer
+support under Article 6(1)(b) of the GDPR.</p>
+<p>Security, fraud prevention and service reliability
+may be supported by our legitimate interests under
+Article 6(1)(f). Information may also be processed
+when required by law.</p>
+
+<h2>4. Third-Party Services</h2>
+<p>KaspCAD Studio uses Google Firebase Authentication
+and Cloud Firestore for account management and online
+project storage.</p>
+<p>Information about Firebase privacy practices is available at:
+<a href="https://firebase.google.com/support/privacy">
+Firebase Privacy and Security</a>.</p>
+<p>When users connect an external material-price
+catalog, the catalog provider may receive technical
+connection information.</p>
+
+<h2>5. International Data Transfers</h2>
+<p>Firebase services may process information outside
+the European Economic Area, including in the United
+States. Applicable data protection safeguards and
+Google's contractual data processing terms apply
+where relevant.</p>
+
+<h2>6. Data Retention</h2>
+<p>Account information and cloud projects are retained
+for as long as needed to provide the requested services.
+Deletion requests are subject to applicable legal
+obligations and provider backup retention periods.</p>
+<p>Locally saved projects remain on your device until
+you remove them or clear the relevant application data.</p>
+
+<h2>7. Data Security</h2>
+<p>We use authentication, access controls and encrypted
+network connections to help protect personal information.
+No storage or transmission system can guarantee
+absolute security.</p>
+
+<h2>8. Your Privacy Rights</h2>
+<p>Under applicable data protection laws, you may request
+access, correction, deletion, restriction, portability
+or object to certain processing of your personal data.</p>
+<p>Where processing is based on consent, you may withdraw
+that consent. You may also lodge a complaint with a
+competent data protection authority.</p>
+
+<h2>9. Account and Data Deletion</h2>
+<p>To request deletion of your account and associated
+personal data, contact us at
+<a href="mailto:kasperv455@gmail.com">kasperv455@gmail.com</a>.
+Identity verification may be required.</p>
+
+<h2>10. Changes to This Policy</h2>
+<p>This policy may be updated when application features
+or data processing practices change.</p>
+
+<h2>11. Contact Us</h2>
+<p>For privacy questions or customer support, contact:
+<a href="mailto:kasperv455@gmail.com">kasperv455@gmail.com</a>.
+</p>
+
+<footer>
+&copy; 2026 KaspCAD Studio
+</footer>
+</main>
+</body>
+</html>
